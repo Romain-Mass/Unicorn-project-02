@@ -1,0 +1,79 @@
+.parcel {
+	min-width: 100%;
+}
+
+.unicorn {
+	display: none;
+}
+
+.avantages {
+	padding: 10px;
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+	align-items: center;
+}
+
+.boites {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	width: 70%;
+}
+
+@media screen and (min-width: 768px) {
+	ul {
+		display: flex;
+		flex-direction: row;
+		gap: 30px;
+	}
+
+	li {
+		display: flex;
+	}
+
+	.burger {
+		display: none;
+	}
+
+	.unicorn {
+		position: absolute;
+		right: 0px;
+		top: 85px;
+		display: flex;
+		height: 50vh;
+	}
+
+	.desc1 p {
+		width: 50%;
+	}
+
+	.avantages {
+		display: flex;
+		flex-direction: row;
+		flex-wrap: wrap;
+	}
+
+	.boites {
+		width: 45%;
+	}
+}
+
+@media screen and (min-width: 1000px) {
+	.unicorn {
+		position: absolute;
+		right: 150px;
+		top: 170px;
+		height: 52vh;
+	}
+
+	.avantages {
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+	}
+
+	.boites {
+		width: 30%;
+	}
+}
