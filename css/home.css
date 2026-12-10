@@ -4,14 +4,6 @@ main {
 	gap: 50px;
 }
 
-.parcel {
-	min-width: 100%;
-}
-
-.unicorn {
-	display: none;
-}
-
 .avantages {
 	padding: 10px;
 	display: flex;
@@ -56,32 +48,6 @@ main {
 }
 
 @media screen and (min-width: 768px) {
-	.nav {
-		display: flex;
-		flex-direction: row;
-		gap: 30px;
-	}
-
-	li {
-		display: flex;
-	}
-
-	.burger {
-		display: none;
-	}
-
-	.unicorn {
-		position: absolute;
-		right: 0px;
-		top: 85px;
-		display: flex;
-		height: 50vh;
-	}
-
-	.desc1 p {
-		width: 50%;
-	}
-
 	.avantages {
 		display: flex;
 		flex-direction: column;
@@ -135,12 +101,6 @@ main {
 		display: flex;
 		flex-direction: row;
 	}
-
-	.links {
-		display: flex;
-		flex-direction: row;
-		justify-content: space-around;
-	}
 }
 
 @media screen and (min-width: 1000px) {
@@ -175,16 +135,5 @@ main {
 
 	.links {
 		gap: 60px;
-	}
-
-	.logos {
-		display: flex;
-		flex-direction: row;
-		justify-content: space-around;
-	}
-
-	.test,
-	.uni-logo {
-		display: flex;
 	}
 }

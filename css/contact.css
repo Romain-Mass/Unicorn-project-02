@@ -1,0 +1,95 @@
+main {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 30px;
+}
+
+.textTest {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	margin-top: 30px;
+}
+
+main p {
+	font-size: 15px;
+}
+
+.contact {
+	background: linear-gradient(270deg, #6062e8 0%, #523682 100%);
+	padding: 40px;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	color: white;
+}
+
+form > label {
+	display: flex;
+	flex-direction: column;
+}
+
+.head-form {
+	display: flex;
+	flex-direction: row;
+	gap: 10px;
+}
+
+form > .head-form > label > input {
+	width: 90%;
+	border-radius: 4px;
+	border: none;
+	padding: 8px;
+}
+
+form > label > input {
+	width: 45%;
+	border-radius: 4px;
+	border: none;
+	padding: 8px;
+}
+
+.reason {
+	height: 10vh;
+	padding: 8px;
+}
+
+form > .submit {
+	width: max-content;
+	align-self: end;
+	background-color: #ffffff;
+	color: #3a3a3a;
+	border: none;
+	padding: 12px 18px;
+	border-radius: 9999px;
+	font-weight: 700;
+}
+
+.news {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+}
+
+@media screen and (min-width: 768px) {
+	main {
+		padding: 40px;
+	}
+
+	.contact {
+		width: 60%;
+		border-radius: 24px;
+	}
+}
+
+@media screen and (min-width: 1000px) {
+	.contact {
+		width: 55%;
+	}
+}

@@ -15,7 +15,7 @@ header {
 }
 
 .title {
-	line-height: 0.5;
+	line-height: 1.5;
 }
 
 .title h1 {
@@ -56,6 +56,14 @@ li > a {
 	list-style: none;
 	text-decoration: none;
 	color: white;
+}
+
+.parcel {
+	min-width: 100%;
+}
+
+.unicorn {
+	display: none;
 }
 
 .trial {
@@ -180,4 +188,51 @@ footer {
 
 .uni-logo {
 	height: 13vh;
+}
+
+@media screen and (min-width: 768px) {
+	.nav {
+		display: flex;
+		flex-direction: row;
+		gap: 30px;
+	}
+
+	li {
+		display: flex;
+	}
+
+	.burger {
+		display: none;
+	}
+
+	.desc1 p {
+		width: 50%;
+	}
+
+	.unicorn {
+		position: absolute;
+		right: 0px;
+		top: 85px;
+		display: flex;
+		height: 50vh;
+	}
+
+	.links {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+	}
+}
+
+@media screen and (min-width: 1000px) {
+	.logos {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+	}
+
+	.test,
+	.uni-logo {
+		display: flex;
+	}
 }
